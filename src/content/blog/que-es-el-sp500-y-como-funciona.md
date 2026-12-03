@@ -89,6 +89,7 @@ Esto significa que, en promedio, **el dinero se duplica cada 7 años**.
 No es magia: es constancia.  
 Y ahí está la lección más grande del índice.  
 No se trata de “acertar”, sino de **permanecer**.  
+Hasta las pautas con datos detrás, como el [rally de Navidad](/blog/rally-de-navidad-bolsa/), fallan cuando menos te lo esperas.  
 
 ---
 

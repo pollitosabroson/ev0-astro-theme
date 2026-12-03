@@ -120,7 +120,7 @@ La regla que lo ordena todo: **el plazo decide el sitio, no al revés.** Lo que 
 1. **Diversifica.** Un fondo que compre miles de empresas a la vez, no la acción de moda que te recomendó tu cuñado en la cena de Navidad.
 2. **Mira las comisiones.** Un 1 % de más al año parece poco; en treinta años se come **una cuarta parte** del resultado.
 3. **Mira los impuestos de tu país** antes de entrar, no después.
-4. Si te da miedo meterlo todo de golpe, **repártelo en tres o cuatro meses**. Estadísticamente, entrar de una vez suele salir mejor, pero **el mejor plan es el que eres capaz de mantener**. (Si prefieres que sea automático, lo vimos en [los roboadvisors](/blog/roboadvisors/).)
+4. Si te da miedo meterlo todo de golpe, **repártelo en tres o cuatro meses**. Estadísticamente, entrar de una vez suele salir mejor, pero **el mejor plan es el que eres capaz de mantener**. (Si prefieres que sea automático, lo vimos en [los roboadvisors](/blog/roboadvisors/).) Y no, esperar al [rally de Navidad](/blog/rally-de-navidad-bolsa/) para acertar el momento no es un plan.
 
 ¿Y entre uno y cinco años? Prudencia: más cerca de lo seguro que de la bolsa.
 
