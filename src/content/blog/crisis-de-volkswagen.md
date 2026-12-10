@@ -18,7 +18,27 @@ faqs:
 video:
   embedUrl: "https://www.youtube.com/embed/mN2fgR9sKxA"
   thumbnailUrl: "https://i.ytimg.com/vi/mN2fgR9sKxA/maxresdefault.jpg"
-  uploadDate: "2026-12-09T21:21:26Z"
+  duration: "PT12M27S"
+  uploadDate: "2026-12-10T15:00:10Z"
+  chapters:
+    - name: "El «coche del pueblo» despide al pueblo"
+      startOffset: 0
+      endOffset: 76
+    - name: "Del Escarabajo al Vocho de Puebla"
+      startOffset: 76
+      endOffset: 211
+    - name: "Qué pasa de verdad con sus números"
+      startOffset: 211
+      endOffset: 372
+    - name: "Los cuatro culpables: China el primero"
+      startOffset: 372
+      endOffset: 520
+    - name: "Qué significa para España"
+      startOffset: 520
+      endOffset: 673
+    - name: "¿Venderla a inversores chinos?"
+      startOffset: 673
+      endOffset: 747
 ---
 
 ## TL;DR
