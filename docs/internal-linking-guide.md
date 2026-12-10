@@ -62,6 +62,7 @@ Cuando escribas un nuevo artículo y menciones cualquiera de estos temas, enlaza
 | Hyrox, L Catterton, LVMH en el deporte, el deporte es el nuevo lujo, economía de la experiencia, estatus que se suda | El deporte es el nuevo lujo: el caso Hyrox | `/blog/el-deporte-es-el-nuevo-lujo-hyrox/` |
 | Labubu, Pop Mart, blind box, coleccionables como inversión, burbuja de una moda, reventa, comprar para revender | Labubu y Pop Mart: ¿moda o burbuja? | `/blog/labubu-pop-mart-moda-o-burbuja/` |
 | fusión Tesla SpaceX, gobierno corporativo, control de voto, comité especial, accionista de control | ¿SpaceX va a comprar Tesla? | `/blog/fusion-tesla-spacex/` |
+| Volkswagen, crisis del automóvil, coche del pueblo, Escarabajo/Vocho, BYD, marcas chinas de coches, aranceles a coches, Dieselgate, despidos masivos en una gran empresa | La crisis de Volkswagen | `/blog/crisis-de-volkswagen/` |
 
 ---
 

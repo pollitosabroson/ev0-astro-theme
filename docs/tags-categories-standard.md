@@ -126,7 +126,7 @@ Lista completa ordenada alfabéticamente. Usa exactamente estos valores.
 `Rally de Navidad` · `Reestructuración de Deuda` · `Reducir Gastos` · `Reduflación` · `Regulación Financiera` · `Reinvención` · `Relaciones Personales` · `Renta Fija` · `Renta Variable` · `Rentabilidad` · `Riesgo Financiero` · `Roboadvisors` · `Roger Federer` · `Rolex` · `S&P 500` · `Salarios Construcción` · `Salud Financiera` · `Semiconductores` · `Skimpflation` · `SpaceX` · `Stablecoins` · `Starlink` · `Subida de Impuestos` · `Swing Pricing` · `Symbian`
 
 ### T – V
-`Tarjeta de Crédito` · `Tarjetas de Crédito` · `Tecnología` · `Tesla` · `Test de Perfil de Inversor` · `Tokenización` · `Trading` · `Trampas Financieras` · `Transferencia de Saldo` · `Tipos de Interés` · `Valor Refugio` · `Viajes Inteligentes`
+`Tarjeta de Crédito` · `Tarjetas de Crédito` · `Tecnología` · `Tesla` · `Test de Perfil de Inversor` · `Tokenización` · `Trading` · `Trampas Financieras` · `Transferencia de Saldo` · `Tipos de Interés` · `Valor Refugio` · `Viajes Inteligentes` · `Volkswagen`
 
 ---
 

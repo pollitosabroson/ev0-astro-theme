@@ -73,7 +73,7 @@ En los negocios, quien controla **el relato** vale tanto como quien tuvo la idea
 
 ## ¿Cuántas veces estuvo Tesla a punto de quebrar?
 
-Dos veces, y entenderlas enseña más sobre invertir que cualquier gráfico. Hoy Tesla vale más que Toyota, Volkswagen y Ford juntas, y por eso muchos la ven indestructible. No lo fue.
+Dos veces, y entenderlas enseña más sobre invertir que cualquier gráfico. Hoy Tesla vale más que Toyota, [Volkswagen](/blog/crisis-de-volkswagen/) y Ford juntas, y por eso muchos la ven indestructible. No lo fue.
 
 **Primera: 2008.** Sin dinero y con la crisis encima. ¿Quién ayudó a salvarla? Un préstamo público del Gobierno de EE. UU. y la entrada de **Daimler (Mercedes)**, que compró alrededor del 10 % por unos 50 millones. Es decir: uno de los gigantes del motor de siempre puso dinero para salvar a la empresa que, quince años después, le comería parte del negocio.
 
