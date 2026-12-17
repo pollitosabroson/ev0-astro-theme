@@ -18,7 +18,27 @@ faqs:
 video:
   embedUrl: "https://www.youtube.com/embed/7ZsZ6P_wOB0"
   thumbnailUrl: "https://i.ytimg.com/vi/7ZsZ6P_wOB0/maxresdefault.jpg"
-  uploadDate: "2026-12-17T15:00:00Z"
+  duration: "PT12M42S"
+  uploadDate: "2026-12-17T15:00:07Z"
+  chapters:
+    - name: "Más de la mitad se pasará del presupuesto"
+      startOffset: 0
+      endOffset: 81
+    - name: "El estudio que enfadó a todo el mundo"
+      startOffset: 81
+      endOffset: 222
+    - name: "La guerra de regalos"
+      startOffset: 222
+      endOffset: 372
+    - name: "Las tres trampas de diciembre"
+      startOffset: 372
+      endOffset: 522
+    - name: "Cinco pasos para no arruinarte (sin quedar de tacaño)"
+      startOffset: 522
+      endOffset: 679
+    - name: "Resumen"
+      startOffset: 679
+      endOffset: 762
 ---
 
 ## TL;DR
