@@ -114,7 +114,7 @@ Lista completa ordenada alfabéticamente. Usa exactamente estos valores.
 `Impacto Económico` · `Impuestos en España` · `Independencia Financiera` · `Indemnización` · `Influencers` · `Inflación` · `Ingresos Pasivos` · `Ingresos Recurrentes` · `Inteligencia Artificial` · `Interés Compuesto` · `Intereses Bancarios` · `Inversión` · `Inversión a Largo Plazo` · `Inversión Inmobiliaria` · `Inversión Inteligente` · `Inversión Pasiva` · `Inversión para Hijos` · `Inversiones` · `Inversiones Familiares` · `IPC` · `IPO` · `IRPF` · `IVA Alimentos`
 
 ### J – K – L
-`Jeff Bezos` · `Jensen Huang` · `Jubilación` · `Klarna` · `L Catterton` · `Labubu` · `Libertad Financiera` · `Liquidez` · `Lonchafinismo` · `Lujo` · `LVMH`
+`Jeff Bezos` · `Jensen Huang` · `Jubilación` · `Klarna` · `L Catterton` · `Labubu` · `Libertad Financiera` · `Liquidez` · `Lonchafinismo` · `Lotería de Navidad` · `Lujo` · `LVMH`
 
 ### M – N
 `Manejo del Dinero` · `Megatendencias` · `Mentalidad de Escasez` · `Mentalidad Millonaria` · `Mercados de Predicción` · `Metas Financieras` · `MiCA` · `Miedo al Dinero` · `Movimiento FIRE` · `MSCI World` · `MyInvestor` · `Neobancos` · `Negociación` · `Negociación con Acreedores` · `Netflix` · `Nokia` · `Nuevos Comienzos` · `Nuevos Impuestos` · `Nudismo Financiero` · `NVIDIA`
