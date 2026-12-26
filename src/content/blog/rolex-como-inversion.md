@@ -10,6 +10,7 @@ video:
   embedUrl: "https://www.youtube.com/embed/JGASd3tRnj0"
   thumbnailUrl: "https://i.ytimg.com/vi/JGASd3tRnj0/maxresdefault.jpg"
   uploadDate: "2026-07-08T20:43:12Z"
+  duration: "PT19M25S"
   chapters:
     - name: "La empresa que nadie puede comprar"
       startOffset: 0
@@ -31,7 +32,7 @@ video:
       endOffset: 1081
     - name: "Lo que sobrevive al tiempo casi nunca es lo que más brilla"
       startOffset: 1081
-      endOffset: 0
+      endOffset: 1165
 ---
 
 ## TL;DR

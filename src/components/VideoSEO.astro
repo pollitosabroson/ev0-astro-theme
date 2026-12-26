@@ -68,14 +68,22 @@ if (duration) {
 }
 
 // Agregar Key Moments (hasPart) si hay capítulos
+// Duración ISO 8601 (PT1H2M3.5S) → segundos, para cerrar el último capítulo
+const d = duration?.match(/^PT(?:(\d+)H)?(?:(\d+)M)?(?:([\d.]+)S)?$/);
+const durationSeconds = d ? Math.floor(+(d[1] ?? 0) * 3600 + +(d[2] ?? 0) * 60 + +(d[3] ?? 0)) : 0;
+
 if (chapters && chapters.length > 0) {
-  videoObject.hasPart = chapters.map((chapter) => ({
-    "@type": "Clip",
-    name: chapter.name,
-    startOffset: chapter.startOffset,
-    endOffset: chapter.endOffset,
-    url: contentUrl ? `${contentUrl}&t=${chapter.startOffset}s` : `${embedUrl}?t=${chapter.startOffset}`,
-  }));
+  videoObject.hasPart = chapters.map((chapter) => {
+    // Google exige endOffset > startOffset: si falta (0), usar la duración o no emitirlo
+    const end = chapter.endOffset > chapter.startOffset ? chapter.endOffset : durationSeconds;
+    return {
+      "@type": "Clip",
+      name: chapter.name,
+      startOffset: chapter.startOffset,
+      ...(end > chapter.startOffset ? { endOffset: end } : {}),
+      url: contentUrl ? `${contentUrl}&t=${chapter.startOffset}s` : `${embedUrl}?t=${chapter.startOffset}`,
+    };
+  });
 }
 
 const jsonLd = JSON.stringify(videoObject, null, 2);

@@ -27,7 +27,7 @@ video:
       endOffset: 665
     - name: "Conclusiones para una Resiliencia Real"
       startOffset: 665
-      endOffset: 0
+      endOffset: 922
 ---
 ---
 ## TL;DR

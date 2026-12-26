@@ -10,6 +10,7 @@ video:
   embedUrl: "https://www.youtube.com/embed/DzSlLUW78RQ"
   thumbnailUrl: "https://i.ytimg.com/vi/DzSlLUW78RQ/maxresdefault.jpg"
   uploadDate: "2026-06-29T14:27:03Z"
+  duration: "PT13M26S"
   chapters:
     - name: "El 1 de julio cambia todo"
       startOffset: 0
@@ -28,7 +29,7 @@ video:
       endOffset: 726
     - name: "Conclusiones y cierre"
       startOffset: 726
-      endOffset: 0
+      endOffset: 806
 ---
 
 ## TL;DR

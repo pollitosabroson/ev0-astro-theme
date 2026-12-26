@@ -11,6 +11,7 @@ video:
   embedUrl: "https://www.youtube.com/embed/4BFoidtO9BU"
   thumbnailUrl: "https://i.ytimg.com/vi/4BFoidtO9BU/maxresdefault.jpg"
   uploadDate: "2026-06-11T12:58:29Z"
+  duration: "PT28M14S"
   chapters:
     - name: "Mañana se decide"
       startOffset: 0
@@ -35,7 +36,7 @@ video:
       endOffset: 1604
     - name: "Conclusión y próximo análisis"
       startOffset: 1604
-      endOffset: 0
+      endOffset: 1694
 ---
 
 ## TL;DR

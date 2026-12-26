@@ -29,7 +29,7 @@ video:
       endOffset: 922
     - name: "Conclusión: La Hoja de Ruta para 2026"
       startOffset: 923
-      endOffset: 0
+      endOffset: 1122
 ---
 
 <div class="bg-zinc-50 border border-zinc-200 rounded-2xl p-8 mb-10">
