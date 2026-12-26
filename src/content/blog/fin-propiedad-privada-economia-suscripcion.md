@@ -26,7 +26,7 @@ video:
       endOffset: 571
     - name: "¿Cómo proteger tu patrimonio ante la economía del acceso?"
       startOffset: 571
-      endOffset: 0
+      endOffset: 768
 ---
 
 <div class="bg-zinc-50 border border-zinc-200 rounded-2xl p-8 mb-10">

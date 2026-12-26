@@ -26,7 +26,7 @@ video:
       endOffset: 787
     - name: "La Vida después de la Muerte y el Futuro IA"
       startOffset: 787
-      endOffset: 0
+      endOffset: 1008
 ---
 
 # Kodak: El gigante que inventó su propia tumba

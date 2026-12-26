@@ -10,6 +10,7 @@ video:
   embedUrl: "https://www.youtube.com/embed/DaFAawb_eNI"
   thumbnailUrl: "https://i.ytimg.com/vi/DaFAawb_eNI/maxresdefault.jpg"
   uploadDate: "2026-06-17T14:29:32Z"
+  duration: "PT18M34S"
   chapters:
     - name: "La contradicción que voy a defender"
       startOffset: 0
@@ -31,7 +32,7 @@ video:
       endOffset: 1016
     - name: "Lo que ninguna calculadora puede medir"
       startOffset: 1016
-      endOffset: 0
+      endOffset: 1114
 ---
 
 ## TL;DR

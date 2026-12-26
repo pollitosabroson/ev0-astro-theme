@@ -26,7 +26,7 @@ video:
       endOffset: 728
     - name: "Conclusiones para una Resiliencia Real"
       startOffset: 728
-      endOffset: 0
+      endOffset: 960
 ---
 
 <div class="bg-zinc-50 border border-zinc-200 rounded-2xl p-8 mb-10">
